@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0b0f1a;
+    color: #eaeaea;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: #0f172a;
+    box-shadow: 0 0 15px #00fff7;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #00fff7;
+    font-weight: 500;
+}
+
+.logo {
+    color: #00fff7;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 40px auto;
+    gap: 20px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 30%;
+    background: #111827;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,255,247,0.3);
+}
+
+.profile-pic img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+    border: 3px solid #00fff7;
+}
+
+.sidebar h3 {
+    margin-top: 20px;
+    color: #00fff7;
+}
+
+.links a {
+    display: block;
+    color: #9ffcff;
+    margin-top: 8px;
+    text-decoration: none;
+}
+
+.skill-tags span {
+    display: inline-block;
+    background: #0f766e;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin: 5px 5px 0 0;
+    font-size: 13px;
+}
+
+.languages {
+    margin-left: 20px;
+}
+
+/* CONTENT */
+.content {
+    width: 70%;
+    background: #111827;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.content h1 {
+    color: #00fff7;
+}
+
+.content h2 {
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.summary, section {
+    margin-bottom: 30px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    border-bottom: 1px solid #1f2933;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    color: #00fff7;
+}
+
+/* PROJECTS */
+.project {
+    background: #0f172a;
+    padding: 15px;
+    border-left: 4px solid #00fff7;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+    .sidebar, .content {
+        width: 100%;
+    }
+}
